@@ -1,0 +1,21 @@
+@font-face{
+  font-family: 'Montserrat';
+  src: url('./assets/fonts/Montserrat-VariableFont_wght.woff') format('woff');
+
+}
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: rgb(211, 171, 248);
+}
+
+h1 {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 50px;
+  min-height: 20vh;
+}
+.center_ele{
+  display: flex;
+  align-items: center;
+}

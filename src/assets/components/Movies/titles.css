@@ -1,0 +1,77 @@
+.movie_title {
+  height: auto;
+  border-radius: 15px;
+  color: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #1c1c1c;
+  padding: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie_title:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+.poster_wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.movie-image {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+.movie_date {
+  font-size: 13px;
+  font-weight: 600;
+  color: antiquewhite;
+  margin-top: 8px;
+  text-align: center;
+  text-shadow: 1px 1px 2px #030000,
+               0 0 5px rgba(0, 0, 0, 0.6);
+}
+
+
+
+.movie_rating {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0;
+  gap: 4px;
+}
+
+.movie_date {
+  font-size: 13px;
+  font-weight: 600;
+  color: #bbb;
+  margin-top: 4px;
+}
+
+.moviedesc {
+  margin-top: 10px;
+  font-size: 14px;
+  text-align: center;
+  color: #ddd;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .movie_details_h3 {
+    font-size: 14px;
+  }
+
+  .movie_date {
+    font-size: 11px;
+  }
+
+  .moviedesc {
+    font-size: 13px;
+  }
+}
+
